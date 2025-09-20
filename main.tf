@@ -201,6 +201,9 @@ resource "aws_eks_cluster" "this" {
     ignore_changes = [
       access_config[0].bootstrap_cluster_creator_admin_permissions,
       bootstrap_self_managed_addons,
+      compute_config,
+      kubernetes_network_config,
+      storage_config,
     ]
   }
 }
